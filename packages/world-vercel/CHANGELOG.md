@@ -1,5 +1,11 @@
 # @workflow/world-vercel
 
+## 5.3.1
+
+### Patch Changes
+
+- [#5058](https://github.com/vercel/workflow/pull/5058) [`c805b90`](https://github.com/vercel/workflow/commit/c805b906e251198bc9b9f4a5340ec144fa288b62) Thanks [@bluepegasus123](https://github.com/bluepegasus123)! - Honor the caller's abort signal when `runs.waitForTerminalStatus` falls back to a plain run read.
+
 ## 5.3.0
 
 ### Minor Changes

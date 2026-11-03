@@ -1,5 +1,13 @@
 # @workflow/web-shared
 
+## 5.0.8
+
+### Patch Changes
+
+- [#5228](https://github.com/vercel/workflow/pull/5228) [`8e90367`](https://github.com/vercel/workflow/commit/8e903677876631f82fa682e5fbf0b483db2625e8) Thanks [@mitul-s](https://github.com/mitul-s)! - Render the trace viewer’s Wake Up Sleep and Resolve Hook actions as standard text-only secondary buttons, without the nested Actions card, and keep their labels stable while they run.
+- Updated dependencies [[`f20e0c6`](https://github.com/vercel/workflow/commit/f20e0c69005cec72218d4e638ac89aac6d4ca725)]:
+  - @workflow/core@5.3.1
+
 ## 5.0.7
 
 ### Patch Changes

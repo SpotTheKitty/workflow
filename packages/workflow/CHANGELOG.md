@@ -1,5 +1,22 @@
 # workflow
 
+## 5.3.1
+
+### Patch Changes
+
+- [#5198](https://github.com/vercel/workflow/pull/5198) [`f20e0c6`](https://github.com/vercel/workflow/commit/f20e0c69005cec72218d4e638ac89aac6d4ca725) Thanks [@VaguelySerious](https://github.com/VaguelySerious)! - Read workflow `response.body` in replayable chunks that start at 64 KiB and grow with the bytes already read, so consumer size limits and cancellation take effect before the whole stored body is loaded. Cancelling a hydrated body after its stored stream has been fully read no longer fails the step.
+- Updated dependencies [[`f20e0c6`](https://github.com/vercel/workflow/commit/f20e0c69005cec72218d4e638ac89aac6d4ca725), [`6291260`](https://github.com/vercel/workflow/commit/629126060cca6313e4ac3df8489402a86f41c362), [`11a904f`](https://github.com/vercel/workflow/commit/11a904fe197483278c2eceb625c13d3c72933b41)]:
+  - @workflow/core@5.3.1
+  - @workflow/nuxt@5.0.8
+  - @workflow/next@5.0.8
+  - @workflow/astro@5.0.8
+  - @workflow/cli@5.0.8
+  - @workflow/nest@5.1.6
+  - @workflow/nitro@5.0.8
+  - @workflow/rollup@5.0.8
+  - @workflow/sveltekit@5.0.8
+  - @workflow/typescript-plugin@5.0.0
+
 ## 5.3.0
 
 ### Minor Changes

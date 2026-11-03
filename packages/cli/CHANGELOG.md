@@ -1,5 +1,16 @@
 # @workflow/cli
 
+## 5.0.8
+
+### Patch Changes
+
+- Updated dependencies [[`11a904f`](https://github.com/vercel/workflow/commit/11a904fe197483278c2eceb625c13d3c72933b41), [`f20e0c6`](https://github.com/vercel/workflow/commit/f20e0c69005cec72218d4e638ac89aac6d4ca725), [`c805b90`](https://github.com/vercel/workflow/commit/c805b906e251198bc9b9f4a5340ec144fa288b62), [`f98fca1`](https://github.com/vercel/workflow/commit/f98fca13f6659e222db7803511b5e92443e7db63), [`a4123ba`](https://github.com/vercel/workflow/commit/a4123baf9768084f4b31604d609672392cb43c84)]:
+  - @workflow/builders@5.0.8
+  - @workflow/core@5.3.1
+  - @workflow/world-vercel@5.3.1
+  - @workflow/world-local@5.2.1
+  - @workflow/web@5.0.8
+
 ## 5.0.7
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @workflow/world-postgres
 
+## 5.1.1
+
+### Patch Changes
+
+- Updated dependencies [[`f98fca1`](https://github.com/vercel/workflow/commit/f98fca13f6659e222db7803511b5e92443e7db63), [`a4123ba`](https://github.com/vercel/workflow/commit/a4123baf9768084f4b31604d609672392cb43c84)]:
+  - @workflow/world-local@5.2.1
+
 ## 5.1.0
 
 ### Minor Changes
