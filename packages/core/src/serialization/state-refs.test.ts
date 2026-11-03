@@ -7,6 +7,7 @@ import {
 } from '../serialization.js';
 import { lineageOf, produce } from '../state.js';
 import { decodeFormatPrefix } from './format.js';
+import { getCommonRevivers } from './reducers/common.js';
 import {
   bindStateContext,
   markStateSource,
@@ -25,7 +26,10 @@ const text = (bytes: Uint8Array) => new TextDecoder().decode(bytes);
 const cold = (...payloads: Uint8Array[]) => {
   const context = new StateContext();
   for (const p of payloads)
-    context.ingest(decodeFormatPrefix(p).payload as Uint8Array);
+    context.ingest(
+      decodeFormatPrefix(p).payload as Uint8Array,
+      getCommonRevivers(globalThis) as Record<string, (v: unknown) => unknown>
+    );
   return context;
 };
 

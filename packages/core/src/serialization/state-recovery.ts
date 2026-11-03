@@ -1,6 +1,7 @@
 import { getWorldLazy } from '../runtime/get-world-lazy.js';
 import type { PayloadKey } from './encryption.js';
 import { decodeFormatPrefix, peekFormatPrefix } from './format.js';
+import { getCommonRevivers } from './reducers/common.js';
 import { STATE_REF_REDUCER, StateContext } from './state-refs.js';
 
 const MAX_PAGES = 1000;
@@ -38,7 +39,10 @@ export async function recoverStateContext(
     bytes += prepared.byteLength;
     if (bytes > MAX_BYTES)
       throw new Error('Workflow state recovery byte limit');
-    context.ingest(decodeFormatPrefix(prepared).payload);
+    context.ingest(
+      decodeFormatPrefix(prepared).payload,
+      getCommonRevivers(globalThis) as Record<string, (v: unknown) => unknown>
+    );
   };
   const run = await world.runs.get(runId, { resolveData: 'all' });
   await ingest(run.input);
